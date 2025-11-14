@@ -164,4 +164,9 @@ public class ProductsService {
 
         return new PageImpl<>(productDTOList, pageable, totalRecords);
     }
+
+    public Products findProductsByName(String name) {
+        return productRepository.findByUrunAdi(name).orElseThrow(() ->
+                new ResourceNotFoundException(String.format(Constants.PRODUCTS_NOT_FOUND, name)));
+    }
 }
