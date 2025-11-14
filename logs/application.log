@@ -1565,3 +1565,67 @@ Caused by: org.hibernate.query.SemanticException: Could not interpret path expre
 2025-11-13 17:03:25 - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, AuthTokenFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, FilterSecurityInterceptor
 2025-11-13 17:03:25 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
 2025-11-13 17:03:25 - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-11-14 10:45:55 - Filter 'webMvcObservationFilter' configured for use
+2025-11-14 10:45:55 - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-14 10:45:55 - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2025-11-14 10:45:56 - 21 mappings in 'requestMappingHandlerMapping'
+2025-11-14 10:45:57 - Patterns [/webjars/**, /**, /swagger-ui.html, /v3/api-docs/**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/test/**'], Ant [pattern='/api/test/**']]
+2025-11-14 10:45:57 - Adding web access control expression [hasRole('ROLE_ADMIN')] for Deferred [Mvc [pattern='/actuator/**'], Ant [pattern='/actuator/**']]
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/v3/api-docs/**'], Ant [pattern='/v3/api-docs/**']]
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui/**'], Ant [pattern='/swagger-ui/**']]
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui.html'], Ant [pattern='/swagger-ui.html']]
+2025-11-14 10:45:57 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/favicon.ico.'], Ant [pattern='/favicon.ico.']]
+2025-11-14 10:45:57 - Adding web access control expression [authenticated] for any request
+2025-11-14 10:45:57 - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, AuthTokenFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, FilterSecurityInterceptor
+2025-11-14 10:45:57 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-11-14 10:45:57 - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-11-14 10:47:36 - Filter 'webMvcObservationFilter' configured for use
+2025-11-14 10:47:36 - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-14 10:47:36 - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2025-11-14 10:47:37 - 21 mappings in 'requestMappingHandlerMapping'
+2025-11-14 10:47:38 - Patterns [/webjars/**, /**, /swagger-ui.html, /v3/api-docs/**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/test/**'], Ant [pattern='/api/test/**']]
+2025-11-14 10:47:38 - Adding web access control expression [hasRole('ROLE_ADMIN')] for Deferred [Mvc [pattern='/actuator/**'], Ant [pattern='/actuator/**']]
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/v3/api-docs/**'], Ant [pattern='/v3/api-docs/**']]
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui/**'], Ant [pattern='/swagger-ui/**']]
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui.html'], Ant [pattern='/swagger-ui.html']]
+2025-11-14 10:47:38 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/favicon.ico.'], Ant [pattern='/favicon.ico.']]
+2025-11-14 10:47:38 - Adding web access control expression [authenticated] for any request
+2025-11-14 10:47:38 - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, AuthTokenFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, FilterSecurityInterceptor
+2025-11-14 10:47:39 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-11-14 10:47:39 - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-11-14 11:03:55 - Filter 'webMvcObservationFilter' configured for use
+2025-11-14 11:03:56 - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-14 11:03:56 - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2025-11-14 11:03:57 - 21 mappings in 'requestMappingHandlerMapping'
+2025-11-14 11:03:58 - Patterns [/webjars/**, /**, /swagger-ui.html, /v3/api-docs/**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/test/**'], Ant [pattern='/api/test/**']]
+2025-11-14 11:03:58 - Adding web access control expression [hasRole('ROLE_ADMIN')] for Deferred [Mvc [pattern='/actuator/**'], Ant [pattern='/actuator/**']]
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/v3/api-docs/**'], Ant [pattern='/v3/api-docs/**']]
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui/**'], Ant [pattern='/swagger-ui/**']]
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui.html'], Ant [pattern='/swagger-ui.html']]
+2025-11-14 11:03:58 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/favicon.ico.'], Ant [pattern='/favicon.ico.']]
+2025-11-14 11:03:58 - Adding web access control expression [authenticated] for any request
+2025-11-14 11:03:58 - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, AuthTokenFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, FilterSecurityInterceptor
+2025-11-14 11:03:58 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-11-14 11:03:58 - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-11-14 11:46:30 - Filter 'webMvcObservationFilter' configured for use
+2025-11-14 11:46:30 - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-11-14 11:46:30 - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2025-11-14 11:46:32 - 25 mappings in 'requestMappingHandlerMapping'
+2025-11-14 11:46:32 - Patterns [/webjars/**, /**, /swagger-ui.html, /v3/api-docs/**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/auth/**'], Ant [pattern='/api/auth/**']]
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/api/test/**'], Ant [pattern='/api/test/**']]
+2025-11-14 11:46:33 - Adding web access control expression [hasRole('ROLE_ADMIN')] for Deferred [Mvc [pattern='/actuator/**'], Ant [pattern='/actuator/**']]
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/v3/api-docs/**'], Ant [pattern='/v3/api-docs/**']]
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui/**'], Ant [pattern='/swagger-ui/**']]
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/swagger-ui.html'], Ant [pattern='/swagger-ui.html']]
+2025-11-14 11:46:33 - Adding web access control expression [permitAll] for Deferred [Mvc [pattern='/favicon.ico.'], Ant [pattern='/favicon.ico.']]
+2025-11-14 11:46:33 - Adding web access control expression [authenticated] for any request
+2025-11-14 11:46:33 - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, AuthTokenFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, FilterSecurityInterceptor
+2025-11-14 11:46:33 - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-11-14 11:46:33 - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice

@@ -31,6 +31,9 @@ public class SatilanUrun {
     @Column
     private String urunAdi;
 
+    @Column
+    private Boolean builtin=false;
+
     @JsonIgnore
     @OneToMany(mappedBy = "satilanUrun")
     private List<Products> product = new ArrayList<>();

@@ -75,7 +75,6 @@ public class ProductsService {
         products.setBirimSatisFiyati(productsRequest.getBirimSatisFiyati());
         products.setMiktar(productsRequest.getMiktar());
         products.setBirim(productsRequest.getBirim());
-        products.setStokAdedi(productsRequest.getStokAdedi());
         //product.setCategory(category);
         productRepository.save(products);
 
@@ -157,7 +156,7 @@ public class ProductsService {
         List<ProductsDTO> productDTOList = typedQuery.getResultList().stream()
                 .map(product -> new ProductsDTO(product.getUrunAdi(), product.getMiktar(),
                         product.getBirim(), product.getBirimAlisFiyati(),
-                        product.getBirimSatisFiyati(), product.getStokAdedi(),
+                        product.getBirimSatisFiyati(),
                         product.getBuiltin(), product.getCreateDate(),
                         product.getUpdateDate()))
                 .collect(Collectors.toList());

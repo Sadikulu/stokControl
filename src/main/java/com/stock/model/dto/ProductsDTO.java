@@ -1,7 +1,5 @@
 package com.stock.model.dto;
 
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -24,8 +22,6 @@ public class ProductsDTO {
     private Long birimAlisFiyati;
 
     private Long birimSatisFiyati;
-
-    private Long stokAdedi;
 
     private Boolean builtin;
 

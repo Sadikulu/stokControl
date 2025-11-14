@@ -37,9 +37,6 @@ public class Products {
     private Long birimSatisFiyati;
 
     @NotBlank
-    private Long stokAdedi;
-
-    @NotBlank
     private Boolean builtin;
 
     @NotNull
